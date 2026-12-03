@@ -12,3 +12,11 @@ pom.xml.asc
 .lein-failures
 .nrepl-port
 .cpcache/
+
+.vs/
+bin/
+obj/
+*.user
+*.suo
+.env
+.env.*

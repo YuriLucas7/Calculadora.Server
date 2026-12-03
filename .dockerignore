@@ -1,0 +1,10 @@
+.git
+.vs
+.vscode
+**/bin
+**/obj
+*.user
+*.log
+.env*
+Dockerfile*
+README*
